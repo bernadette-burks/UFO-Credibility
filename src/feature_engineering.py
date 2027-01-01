@@ -1,10 +1,8 @@
-"""
-Filename: feature_engineering.py
-Author: Bernadette Burks
-Created: July 14, 2026
-Location: Arundel, ME
-Description: This module is responsible for engineering features from the preprocessed UFO report data. It transforms the extracted metadata and features into a format suitable for machine learning models in the UFO Credibility Analysis project.
-"""
+# Filename: /src/feature_engineering.py
+# Project: UFO Credibility Analysis
+# Author: Bernadette Burks
+# Created: July 14, 2026
+# Description: Engineering features from the preprocessed UFO report data for the UFO Credibility Analysis project.
 
 # Import Libraries and Modules to Script
 import pandas as pd

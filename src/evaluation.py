@@ -1,7 +1,8 @@
-# evaluation.py
-# author: Bernadette Burks
-# created: July 14, 2026
-# location: Arundel, ME
+# Filename: /src/evaluation.py
+# Project: UFO Credibility Analysis
+# Author: Bernadette Burks
+# Created: July 14, 2026
+# Description: Evaluating the performance of machine learning models for UFO Credibility Analysis project.
 
 from sklearn.metrics import accuracy_score, mean_absolute_error, mean_squared_error, root_mean_squared_error, silhouette_score as sk_silhouette_score
 
@@ -13,6 +14,9 @@ def evaluate_model(model, X_test, y_test):
 		'accuracy': None,
 		'rmse': None,
 		'mae': None,
+		'rmse': None,
+		'mse': None,
+		'rmse': None,
 		'silhouette_score': None,
 	}
 

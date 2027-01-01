@@ -12,7 +12,7 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-from src.data_loader import DATA_DIR, load_files
+from data_loader import DATA_DIR, load_files
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"

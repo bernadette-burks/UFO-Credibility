@@ -5,12 +5,12 @@
 # Description: Main Entry Point for UFO Credibility Analysis Project
 
 # Import Libraries and Modules to Script
-from src.data_loader import load_all_files
-from src.preprocessing import process_file
-from src.feature_engineering import engineer_features
-from src.train import train_anomaly_model, train_credibility_model, train_forecast_model, train_cluster_model, credibility_model, forecast_model, cluster_model, anomaly_model, X_train, y_train    
-from src.prediction import predict
-from src.utilities import *
+from data_loader import load_all_files
+from preprocessing import process_file
+from feature_engineering import engineer_features
+from train import train_anomaly_model, train_credibility_model, train_forecast_model, train_cluster_model, credibility_model, forecast_model, cluster_model, anomaly_model, X_train, y_train    
+from prediction import predict
+from utilities import *
 import os
 import pickle
 import streamlit
