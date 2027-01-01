@@ -1,4 +1,9 @@
-"""UFO Cred — Mission Control. Dashboard-first, real inventory, honest ML placeholders."""
+# Filename: /src/streamlit_app.py
+# Project: UFO Credibility Analysis
+# Author: Bernadette Burks
+# Created: July 14, 2026
+# Description: Streamlit dashboard UI and functionality for UFO Credibility Analysis project
+
 from __future__ import annotations
 
 import base64
