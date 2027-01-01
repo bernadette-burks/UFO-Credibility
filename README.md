@@ -20,6 +20,18 @@ pdfplumber
 opencv-python  
 
 ## Installation
+For local installation, download files and open folder with your desired terminal and run script (example for Windows PowerShell users):
+```
+python -m venv .venv
+```
+Activate the environment:
+```
+.\.venv\Scripts\Activate.ps1
+```
+Finally, install packages from requirements in root folder:
+```
+pip install requirements.txt
+```
 
 
 ## Functional Modules
